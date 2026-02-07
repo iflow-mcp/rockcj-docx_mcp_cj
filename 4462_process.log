@@ -1,0 +1,3 @@
+[2026-02-07] [步骤1] 获取项目: fork并克隆项目成功，github_url=rockcj/Docx_MCP_cj, fork_url=https://github.com/iflow-mcp/rockcj-docx_mcp_cj
+[2026-02-07] [步骤2] 阅读代码: 项目是Python MCP服务端项目，使用FastMCP库，支持stdio协议，未过期
+[2026-02-07] [步骤3] 本地测试: 成功，获取到42个工具
